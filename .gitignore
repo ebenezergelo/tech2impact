@@ -1,0 +1,9 @@
+.next
+node_modules
+.env_local
+.DS_Store
+supabase
+docs
+scripts
+app/api
+middleware.ts
